@@ -22,7 +22,7 @@ const organizationSchema = {
   "name": "Next App Inc.",
   "alternateName": "Best Mobile App Development Company in USA",
   "url": "https://www.nextappinc.com/",
-  "logo": "https://www.nextappinc.com/_next/image?url=%2Flogo.webp&w=640&q=75",
+  "logo": "https://www.nextappinc.com/logo.webp",
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+1-347-384-5097",

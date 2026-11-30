@@ -8,6 +8,11 @@ const BLOG_ORIGIN = (
 const nextConfig = {
   /* config options here */
   // reactCompiler: true,
+  images: {
+    // Serve /public images directly as static files instead of through Vercel's /_next/image
+    // optimizer, whose usage quota is exhausted (it returns 402 and the images render broken).
+    unoptimized: true,
+  },
   async rewrites() {
     return [
       { source: '/blog', destination: `${BLOG_ORIGIN}/blog` },
