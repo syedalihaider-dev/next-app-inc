@@ -6,7 +6,8 @@ import styles from './ContactSection.module.css';
 import MyButton from '@/components/layout/MyButton';
 import { SITE_CONFIG } from '@/configs/site-config';
 
-const ContactSection = ({ isNewDesign = false }) => {
+// `heading` optionally overrides the default heading; <span>s inside it take the highlight colour.
+const ContactSection = ({ isNewDesign = false, heading }) => {
     const router = useRouter();
     const [selectedServices, setSelectedServices] = useState([]);
     const [formData, setFormData] = useState({
@@ -116,7 +117,12 @@ const ContactSection = ({ isNewDesign = false }) => {
 
             <div className="container">
                 <div className={styles.header}>
-                    {!isNewDesign ? (
+                    {heading ? (
+                        <>
+                            <span className={styles.badge}>CONTACT US</span>
+                            <h2 className={`${styles.heading} ${styles.customHeading}`}>{heading}</h2>
+                        </>
+                    ) : !isNewDesign ? (
                         <>
                             <span className={styles.badge}>CONTACT US</span>
                             <h2 className={styles.heading}>   

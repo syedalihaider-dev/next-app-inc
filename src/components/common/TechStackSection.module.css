@@ -21,6 +21,24 @@
     color: var(--primary-color);
 }
 
+.customHeading span {
+    color: var(--primary-color);
+}
+
+.description {
+    max-width: 820px;
+    margin: 18px auto 0;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #555;
+}
+
+@media (max-width: 1399px) {
+    .description {
+        font-size: 15px;
+    }
+}
+
 .tabsWrapper {
     display: flex;
     flex-wrap: wrap;

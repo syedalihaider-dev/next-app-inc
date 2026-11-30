@@ -91,7 +91,8 @@ const techStacks = {
     // ]
 };
 
-const TechStackSection = () => {
+// `title` and `description` are optional overrides; <span>s inside `title` take the accent colour.
+const TechStackSection = ({ title, description }) => {
     const [activeTab, setActiveTab] = useState('FRONT-END');
     const activeStack = techStacks[activeTab] || techStacks['FRONT-END'];
 
@@ -99,10 +100,15 @@ const TechStackSection = () => {
         <section className={styles.techStackSection}>
             <div className="container">
                 <div className={styles.headerArea}>
-                    <h2 className={styles.heading}>
-                        We Build on  <br />
-                        <span className={styles.purpleText}>Technologies You Can Trust</span>
-                    </h2>
+                    {title ? (
+                        <h2 className={`${styles.heading} ${styles.customHeading}`}>{title}</h2>
+                    ) : (
+                        <h2 className={styles.heading}>
+                            We Build on  <br />
+                            <span className={styles.purpleText}>Technologies You Can Trust</span>
+                        </h2>
+                    )}
+                    {description && <p className={styles.description}>{description}</p>}
                 </div>
 
                 <div className={styles.tabsWrapper}>

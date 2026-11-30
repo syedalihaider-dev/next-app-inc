@@ -68,6 +68,10 @@
     color: var(--primary-color);
 }
 
+.customHeading span {
+    color: var(--primary-color);
+}
+
 .blueText {
     color: var(--primary-color);
 }

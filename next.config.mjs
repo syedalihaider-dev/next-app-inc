@@ -136,6 +136,13 @@ const nextConfig = {
         destination: '/industries/real-estate-app-development',
         statusCode: 301,
       },
+
+      // Location Pages
+      ...['chicago', 'dallas', 'houston', 'los-angeles', 'new-york', 'san-francisco'].map((city) => ({
+        source: `/mobile-app-development-${city}.php`,
+        destination: `/mobile-app-development-${city}`,
+        statusCode: 301,
+      })),
     ];
   },
 };
